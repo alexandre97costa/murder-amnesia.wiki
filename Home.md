@@ -3,7 +3,7 @@
 Bem vindo ao GDD de Murder Amnesia!
 
 # Índice
-- [Introdução](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+- [Introdução](/Introdução)
 - [História e Narrativa](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 - [Jogabilidade](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 - [Arte](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
