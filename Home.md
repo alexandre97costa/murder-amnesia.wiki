@@ -4,5 +4,9 @@ Bem vindo ao GDD de Murder Amnesia!
 
 # Índice
 - [Introdução](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
-- [Introdução](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
-- [Introdução](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+- [História e Narrativa](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+- [Jogabilidade](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+- [Arte](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+- [Documentação Técnica](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+- [Planeamento e Análise do Projeto](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+- [Referências](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
